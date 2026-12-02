@@ -59349,5 +59349,6 @@
  "ambient": {
   "level": 1.3,
   "lively": true
- }
+ },
+ "look": "pbr"
 }

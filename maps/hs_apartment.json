@@ -4521,5 +4521,6 @@
  ],
  "ambient": {
   "level": 0.7
- }
+ },
+ "look": "pbr"
 }
