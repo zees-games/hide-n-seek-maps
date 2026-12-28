@@ -44,6 +44,13 @@ Every map has a loop to run round, a high place, a spot a seeker must crouch to 
 | `hs_museum` (Halden Museum) | Two storeys round a rotunda with a whale skeleton, galleries, a dinosaur hall |
 | `hs_park` (Pinecrest Park) | Play towers and tubes, toilets, a tennis court, a pond, a ranger's cabin, woods |
 
+## Shared props
+
+| What | Where |
+|---|---|
+| Models and PBR sets shared by the games | [zees-games/common-props](https://github.com/zees-games/common-props), checked out beside this repository |
+| Staging them as `.stores/` | gs-map-convert `tools/stage_stores.sh <this repository>` (takes `../common-props` by default) |
+
 ## Quality and ongoing improvement
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.
