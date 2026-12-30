@@ -55,6 +55,10 @@ Every map has a loop to run round, a high place, a spot a seeker must crouch to 
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.
 
+## Documentation
+
+- [`docs/import-notes.md`](docs/import-notes.md): How each imported map was made, with the importer flags used and the bot results.
+
 ## Status
 
 - This pack is still a big work in progress and in development. A lot of it works, but it is not ready for general release or use yet.

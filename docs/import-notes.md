@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Import notes
 
 How each imported map was made, with the importer flags used and the bot results. Maintainer notes; the README has the credits table.
